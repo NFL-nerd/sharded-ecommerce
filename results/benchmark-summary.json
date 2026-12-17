@@ -1,0 +1,122 @@
+{
+  "env": {
+    "cpu": "AMD Ryzen 3 3250U with Radeon Graphics         ",
+    "cores": 4,
+    "ramGB": 13.95,
+    "platform": "win32 10.0.26300",
+    "node": "v22.20.0"
+  },
+  "connections": 20,
+  "duration": 15,
+  "runs": 1,
+  "summary": [
+    {
+      "shards": 1,
+      "scenario": "GET /customers/7 (single-shard)",
+      "key": "customer_by_id",
+      "reqPerSec": 692.47,
+      "latencyAvgMs": 28.29,
+      "latencyP50Ms": 24,
+      "latencyP99Ms": 114,
+      "totalRequests": 10387,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 1,
+      "scenario": "GET /customers (scatter-gather)",
+      "key": "customers_list",
+      "reqPerSec": 541.21,
+      "latencyAvgMs": 36.47,
+      "latencyP50Ms": 31,
+      "latencyP99Ms": 122,
+      "totalRequests": 8118,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 1,
+      "scenario": "GET /products (replica read)",
+      "key": "products_list",
+      "reqPerSec": 653.07,
+      "latencyAvgMs": 30.1,
+      "latencyP50Ms": 29,
+      "latencyP99Ms": 58,
+      "totalRequests": 9796,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 2,
+      "scenario": "GET /customers/7 (single-shard)",
+      "key": "customer_by_id",
+      "reqPerSec": 759.94,
+      "latencyAvgMs": 25.79,
+      "latencyP50Ms": 24,
+      "latencyP99Ms": 60,
+      "totalRequests": 11399,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 2,
+      "scenario": "GET /customers (scatter-gather)",
+      "key": "customers_list",
+      "reqPerSec": 473.34,
+      "latencyAvgMs": 41.74,
+      "latencyP50Ms": 39,
+      "latencyP99Ms": 92,
+      "totalRequests": 7100,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 2,
+      "scenario": "GET /products (replica read)",
+      "key": "products_list",
+      "reqPerSec": 631.8,
+      "latencyAvgMs": 31.15,
+      "latencyP50Ms": 30,
+      "latencyP99Ms": 61,
+      "totalRequests": 9477,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 3,
+      "scenario": "GET /customers/7 (single-shard)",
+      "key": "customer_by_id",
+      "reqPerSec": 758.27,
+      "latencyAvgMs": 25.87,
+      "latencyP50Ms": 24,
+      "latencyP99Ms": 57,
+      "totalRequests": 11374,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 3,
+      "scenario": "GET /customers (scatter-gather)",
+      "key": "customers_list",
+      "reqPerSec": 367.2,
+      "latencyAvgMs": 53.99,
+      "latencyP50Ms": 51,
+      "latencyP99Ms": 121,
+      "totalRequests": 5508,
+      "errors": 0,
+      "runs": 1
+    },
+    {
+      "shards": 3,
+      "scenario": "GET /products (replica read)",
+      "key": "products_list",
+      "reqPerSec": 609.47,
+      "latencyAvgMs": 32.32,
+      "latencyP50Ms": 30,
+      "latencyP99Ms": 73,
+      "totalRequests": 9142,
+      "errors": 0,
+      "runs": 1
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+shards,scenario,req_per_sec,latency_avg_ms,latency_p50_ms,latency_p99_ms,total_requests,errors
+1,"GET /customers/7 (single-shard)",692.47,28.29,24,114,10387,0
+1,"GET /customers (scatter-gather)",541.21,36.47,31,122,8118,0
+1,"GET /products (replica read)",653.07,30.1,29,58,9796,0
+2,"GET /customers/7 (single-shard)",759.94,25.79,24,60,11399,0
+2,"GET /customers (scatter-gather)",473.34,41.74,39,92,7100,0
+2,"GET /products (replica read)",631.8,31.15,30,61,9477,0
+3,"GET /customers/7 (single-shard)",758.27,25.87,24,57,11374,0
+3,"GET /customers (scatter-gather)",367.2,53.99,51,121,5508,0
+3,"GET /products (replica read)",609.47,32.32,30,73,9142,0
